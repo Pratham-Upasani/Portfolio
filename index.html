@@ -3,179 +3,555 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Computer Science student exploring software engineering and AI, building practical projects and continuously expanding my technical skills.">
-  <title>Pratham Upasani | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Pratham Upasani — 3rd-year B.Tech CSE student in Indore building full-stack TypeScript/PERN web apps, Flutter AI mobile apps, Java tools, and C++ systems.">
+  <title>Pratham Upasani — Software &amp; AI Engineer</title>
+  <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
   <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Pratham Upasani home"><img src="assets/ProfilePicture.jpg" alt="Pratham Upasani" class="brand-photo"><span>Pratham Upasani<span class="brand-dot">.</span></span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="wordmark" href="#top">Pratham Upasani</a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+        </svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4.5 4.5L15.5 15.5M15.5 4.5L4.5 15.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+        </svg>
+      </button>
+      <ul class="nav-links" id="primary-nav">
+        <li><a href="#systems">Systems</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#credentials">Background</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> STUDENT • ASPIRING DEVELOPER</p>
-          <h1>Pratham <span>Upasani.</span></h1>
-            <p class="hero-text">I'm Pratham Upasani — a passionate developer exploring software engineering and AI, driven by the curiosity to build, experiment, and create.</p>          <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↗</span></a><a class="text-link" href="#contact">Let’s connect <span>→</span></a></div>
-          <div class="hero-meta"></div>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-layout">
+        <div class="hero-lead">
+          <h1>Software &amp; AI engineer building across web, mobile, and core systems.</h1>
+          <p class="hero-summary">
+            I am Pratham Upasani, a 3rd-year B.Tech Computer Science student at IIST Indore. I build production-oriented applications in TypeScript/PERN, Flutter with OCR and Firebase, Java desktop utilities, and algorithmic C++ tools.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#systems">
+              <span>Inspect Shipped Systems</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a class="btn-secondary" href="mailto:prathamupasani75@gmail.com">prathamupasani75@gmail.com</a>
+          </div>
+          <div class="hero-links" aria-label="Developer profiles">
+            <a href="https://github.com/Pratham-Upasani" target="_blank" rel="noreferrer">
+              GitHub
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/pratham-upasani-438bb7328/" target="_blank" rel="noreferrer">
+              LinkedIn
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a href="https://www.hackerrank.com/profile/prathamupasani75" target="_blank" rel="noreferrer">
+              HackerRank
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+          </div>
         </div>
-        <div class="hero-art profile-art">
-    <img
-        src="assets/ProfilePicture.jpg"
-        alt="Pratham Upasani"
-        class="profile-picture"
-    >
-</div>
+
+        <aside class="dossier-panel" aria-label="Interactive system index">
+          <div class="dossier-head">
+            <span class="mono-label">Shipped System Index</span>
+            <span class="mono-label dossier-counter" id="dossier-counter">1 / 6</span>
+          </div>
+
+          <div class="dossier-list" role="tablist" aria-label="Select a project to inspect">
+            <button class="dossier-tab is-active" type="button" role="tab" aria-selected="true" data-project="catalogmatch">
+              <span class="tab-name">CatalogMatchAI</span>
+              <span class="tab-tech">TypeScript · PERN · AI</span>
+            </button>
+            <button class="dossier-tab" type="button" role="tab" aria-selected="false" data-project="labelscan">
+              <span class="tab-name">LabelScan</span>
+              <span class="tab-tech">Flutter · OCR · AI</span>
+            </button>
+            <button class="dossier-tab" type="button" role="tab" aria-selected="false" data-project="medcaller">
+              <span class="tab-name">MedCaller</span>
+              <span class="tab-tech">Flutter · Firebase · Vosk</span>
+            </button>
+            <button class="dossier-tab" type="button" role="tab" aria-selected="false" data-project="fileencryption">
+              <span class="tab-name">File Encryption Tool</span>
+              <span class="tab-tech">Java · Swing · XOR</span>
+            </button>
+            <button class="dossier-tab" type="button" role="tab" aria-selected="false" data-project="filemerge">
+              <span class="tab-name">File Merge Optimizer</span>
+              <span class="tab-tech">C++ · Greedy · Min-Heap</span>
+            </button>
+            <button class="dossier-tab" type="button" role="tab" aria-selected="false" data-project="ytmp3">
+              <span class="tab-name">YTmp3 &amp; Python OOP</span>
+              <span class="tab-tech">Flutter · Python</span>
+            </button>
+          </div>
+
+          <div class="dossier-detail" id="dossier-detail" aria-live="polite">
+            <div class="dossier-detail-top">
+              <h2 id="detail-title">CatalogMatchAI</h2>
+              <span class="mono-tag" id="detail-domain">Full-Stack &amp; AI</span>
+            </div>
+            <p class="dossier-desc" id="detail-desc">
+              Wholesale storefront generator built on PostgreSQL, Express, React, and Node. Imports Excel/CSV catalogs, verifies buyer enquiries via email OTP, and powers an AI shopping assistant for budget-constrained bulk orders.
+            </p>
+            <dl class="dossier-meta">
+              <div>
+                <dt>Core Stack</dt>
+                <dd id="detail-stack">TypeScript, React, Express, PostgreSQL, Workers AI, Playwright</dd>
+              </div>
+              <div>
+                <dt>Architecture Note</dt>
+                <dd id="detail-note">Includes PostgreSQL migrations, R2 photo storage hooks, and Vitest/Playwright verification.</dd>
+              </div>
+            </dl>
+            <div class="dossier-footer">
+              <a class="inline-repo-link" id="detail-link" href="https://github.com/Pratham-Upasani/CatalogMatchAI" target="_blank" rel="noreferrer">
+                <span>View Repository</span>
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </a>
+              <span class="mono-hint">Click row or use ↑ / ↓ keys</span>
+            </div>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <section class="section about-section" id="about">
-      <div class="container two-col about-layout">
-        <div class="about-heading">
-          <h2>About Me</h2>
-          <span class="about-accent" aria-hidden="true"></span>
+    <section class="section" id="systems">
+      <div class="container">
+        <div class="section-bar">
+          <h2>Shipped Systems</h2>
+          <div class="filter-bar" role="group" aria-label="Filter systems by category">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-Stack &amp; AI</button>
+            <button class="filter-btn" type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
+            <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Systems &amp; DSA</button>
+          </div>
         </div>
-        <div class="about-copy">
-          <p>I'm a computer science student passionate about technology, software development, and exploring the possibilities of AI. I enjoy turning ideas into practical solutions, experimenting with new technologies, and continuously improving my problem-solving skills.</p>
-          <p>Beyond coding, I'm always curious to learn, explore creative ideas, and take on challenges that push me to think differently.</p>
-          <div class="interest-tags"><span>Problem solving</span><span>Technology</span><span>Design</span></div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section education-section" id="education">
-      <div class="container"><div class="section-heading"><div><h2>Education</h2></div></div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-content">
-              <span class="timeline-dot" aria-hidden="true"></span>
-              <span class="timeline-year">2024–2028</span>
-              <h3>B.Tech, Computer Science</h3>
-              <p class="muted">Indore Institute of Science and Technology</p>
-              <p class="timeline-detail">Computer Science</p>
+        <div class="systems-ledger" id="systems-ledger">
+          <article class="system-band" data-category="fullstack">
+            <div class="band-id">
+              <h3>CatalogMatchAI</h3>
+              <p class="mono-meta">Full-Stack &amp; AI · TypeScript</p>
+              <a class="band-link" href="https://github.com/Pratham-Upasani/CatalogMatchAI" target="_blank" rel="noreferrer">
+                Repository
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </a>
+            </div>
+            <div class="band-body">
+              <p>Turns supplier Excel/CSV sheets into a searchable wholesale storefront with an AI purchasing assistant that matches bulk quantities to budget constraints and routes verified buyer enquiries.</p>
+            </div>
+            <div class="band-specs">
+              <span class="spec-label">Stack</span>
+              <p class="mono-spec">React · Express · PostgreSQL · Node · Workers AI · Playwright</p>
             </div>
           </article>
-          <article class="timeline-item">
-            <div class="timeline-content">
-              <span class="timeline-dot" aria-hidden="true"></span>
-              <span class="timeline-year">2023–2024</span>
-              <h3>Higher Secondary (Class XII)</h3>
-              <p class="muted">Chameli Devi Public School</p>
-              <p class="timeline-detail">PCM: 79.5%</p>
+
+          <article class="system-band" data-category="mobile fullstack">
+            <div class="band-id">
+              <h3>LabelScan</h3>
+              <p class="mono-meta">Mobile &amp; AI · Flutter</p>
+              <a class="band-link" href="https://github.com/Pratham-Upasani/LabelScan" target="_blank" rel="noreferrer">
+                Repository
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </a>
+            </div>
+            <div class="band-body">
+              <p>AI-driven compliance mobile application built in Flutter to capture product packaging labels, run OCR extraction and AI field analysis, and verify declarations against Legal Metrology rules with Passed/Failed history and rescan reporting.</p>
+            </div>
+            <div class="band-specs">
+              <span class="spec-label">Stack</span>
+              <p class="mono-spec">Flutter · Dart · OCR Pipeline · AI Analysis · Mobile UI</p>
             </div>
           </article>
-          <article class="timeline-item">
-            <div class="timeline-content">
-              <span class="timeline-dot" aria-hidden="true"></span>
-              <span class="timeline-year">2021–2022</span>
-              <h3>Secondary (Class X)</h3>
-              <p class="muted">Chameli Devi Public School</p>
-              <p class="timeline-detail">CBSE: 74.5%</p>
+
+          <article class="system-band" data-category="mobile fullstack">
+            <div class="band-id">
+              <h3>MedCaller</h3>
+              <p class="mono-meta">Mobile &amp; Cloud · Flutter</p>
+              <a class="band-link" href="https://github.com/Pratham-Upasani/Med-Caller" target="_blank" rel="noreferrer">
+                Repository
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </a>
+            </div>
+            <div class="band-body">
+              <p>Healthcare caller-identification and patient record assistant built for doctors. Syncs clinical profiles in Cloud Firestore, integrates Android call logs and direct calling, and uses Vosk offline speech recognition for voice workflows.</p>
+            </div>
+            <div class="band-specs">
+              <span class="spec-label">Stack</span>
+              <p class="mono-spec">Flutter · Firebase Auth · Cloud Firestore · Provider · Vosk ASR</p>
+            </div>
+          </article>
+
+          <article class="system-band" data-category="systems">
+            <div class="band-id">
+              <h3>File Encryption Tool</h3>
+              <p class="mono-meta">Desktop Utility · Java</p>
+              <span class="band-status">Desktop Swing Build</span>
+            </div>
+            <div class="band-body">
+              <p>Java Swing and AWT desktop application implementing password-based repeating-key XOR encryption and decryption over buffered file streams, enabling clean payload recovery through a dedicated GUI.</p>
+            </div>
+            <div class="band-specs">
+              <span class="spec-label">Stack</span>
+              <p class="mono-spec">Java · Swing · AWT · Buffered File I/O · XOR Cipher</p>
+            </div>
+          </article>
+
+          <article class="system-band" data-category="systems">
+            <div class="band-id">
+              <h3>File Merge Cost Optimizer</h3>
+              <p class="mono-meta">Algorithms · C++</p>
+              <span class="band-status">ADA Optimization</span>
+            </div>
+            <div class="band-body">
+              <p>Optimal Merge Pattern solver in C++ that greedily pairs minimum-size files via a Min-Heap strategy to minimize cumulative merge cost for external sorting and storage workloads in O(n log n) time.</p>
+            </div>
+            <div class="band-specs">
+              <span class="spec-label">Stack</span>
+              <p class="mono-spec">C++ · Greedy Algorithms · Min-Heap · O(n log n)</p>
+            </div>
+          </article>
+
+          <article class="system-band" data-category="mobile systems">
+            <div class="band-id">
+              <h3>YTmp3 &amp; Python OOP Suite</h3>
+              <p class="mono-meta">Utilities · Flutter &amp; Python</p>
+              <div class="band-multi-links">
+                <a class="band-link" href="https://github.com/Pratham-Upasani/VibeCodingApps/tree/main/Youtube%20To%20Mp3%20Converter" target="_blank" rel="noreferrer">
+                  YTmp3
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                    <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                  </svg>
+                </a>
+                <a class="band-link" href="https://github.com/Pratham-Upasani/Python-DSA" target="_blank" rel="noreferrer">
+                  Python-DSA
+                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                    <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="band-body">
+              <p>Android Flutter tool for extracting audio and video streams from YouTube URLs, paired with modular Python OOP task management (encapsulation, inheritance, priority sorting) and reversible XOR Encryption modules.</p>
+            </div>
+            <div class="band-specs">
+              <span class="spec-label">Stack</span>
+              <p class="mono-spec">Flutter · Dart · Python · OOP · Data Structures</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section skills-section" id="skills">
-      <div class="container"><div class="section-heading"><div><h2>Technical Skills</h2></div></div>
-        <div class="skills-grid">
-          <article class="skill-card">
-            <div class="skill-card-top"><div class="skill-symbol green">Py</div></div>
-            <h3>Python</h3>
-            <p>Writing scripts, solving problems, and building beginner projects.</p>
-            <div class="skill-topics"><span>Scripting</span><span>Problem solving</span><span>Projects</span></div>
-          </article>
-          <article class="skill-card">
-            <div class="skill-card-top"><div class="skill-symbol violet">C</div></div>
-            <h3>C / C++</h3>
-            <p>Developing a strong foundation in programming concepts and data structures.</p>
-            <div class="skill-topics"><span>Fundamentals</span><span>Data structures</span></div>
-          </article>
-          <article class="skill-card">
-            <div class="skill-card-top"><div class="skill-symbol blue">SQL</div></div>
-            <h3>SQL</h3>
-            <p>Working with relational databases and writing queries to explore data.</p>
-            <div class="skill-topics"><span>Relational data</span><span>Queries</span></div>
-          </article>
+    <section class="section section-alt" id="stack">
+      <div class="container">
+        <div class="section-bar">
+          <h2>Technical Capabilities</h2>
+        </div>
+        <div class="spec-matrix">
+          <div class="spec-row">
+            <div class="spec-key">Languages</div>
+            <div class="spec-val">TypeScript, Python, Java, C, C++, Dart, SQL, HTML5, CSS3, JavaScript, 8086 Assembly</div>
+          </div>
+          <div class="spec-row">
+            <div class="spec-key">Web &amp; Mobile Frameworks</div>
+            <div class="spec-val">React, Express, Node.js, Flutter, Firebase Auth, Cloud Firestore, Java Swing &amp; AWT, JDBC, JSP, NumPy, Pandas</div>
+          </div>
+          <div class="spec-row">
+            <div class="spec-key">Core CS Foundations</div>
+            <div class="spec-val">Data Structures &amp; Algorithms, Greedy Optimization (Min-Heap), Object-Oriented Programming, Relational Databases (DDL/DML), Computer Networks (STP, Inter-VLAN), OCR &amp; AI Pipelines</div>
+          </div>
+          <div class="spec-row">
+            <div class="spec-key">Tooling &amp; Verification</div>
+            <div class="spec-val">PostgreSQL, MySQL, Git, GitHub, Cloudflare Workers &amp; R2, Playwright, Vitest, Cisco Packet Tracer, Android Studio, LaTeX</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section projects-section" id="projects">
-      <div class="container"><div class="section-heading"><div><h2>Projects</h2></div></div>
-        <div class="projects-grid">
-          <article class="project-card project-purple"><h3>LabelScan</h3><p>An AI-driven compliance app developed with Flutter, for scanning product labels and verifying them against the legal metrology rules.</p></article>
-          <article class="project-card project-green"><h3>MedCaller</h3><p>An AI-driven TrueCaller app developed with Flutter, for doctors to view patient's past info and manage records efficiently.</p></article>
-          <article class="project-card project-orange"><h3>YTmp3</h3><p>An Android app developed using Flutter, for quickly installing audio and video from a YouTube URL.</p><a class="project-link" href="https://github.com/Pratham-Upasani/VibeCodingApps/tree/main/Youtube%20To%20Mp3%20Converter" target="_blank" rel="noreferrer">Click me <span>↗</span></a></article>
-          <article class="project-card project-purple"><h3>Python OOPS Project</h3><p>A Python task manager demonstrating object-oriented concepts such as abstraction, inheritance, encapsulation, status validation, and priority-based sorting.</p><a class="project-link" href="https://github.com/Pratham-Upasani/Python-DSA/blob/main/MiniOOPSProject.py" target="_blank" rel="noreferrer">Click me <span>↗</span></a></article>
-          <article class="project-card project-green"><h3>XOR Enryption</h3><p>An educational Python project demonstrating reversible XOR text encoding and decoding with numeric and repeating string keys.</p><a class="project-link" href="https://github.com/Pratham-Upasani/Python-DSA/blob/main/XOREncryption.py" target="_blank" rel="noreferrer">Click me <span>↗</span></a></article>
+    <section class="section" id="credentials">
+      <div class="container credentials-grid">
+        <div class="credentials-left">
+          <h2>Education &amp; Credentials</h2>
+
+          <div class="edu-list">
+            <article class="edu-entry">
+              <div class="edu-top">
+                <h3>B.Tech in Computer Science &amp; Engineering</h3>
+                <span class="mono-meta">2024 – 2028</span>
+              </div>
+              <p class="edu-org">Indore Institute of Science and Technology (IIST), Indore · RGPV Bhopal</p>
+              <p class="edu-detail">Coursework: Data Structures, Analysis &amp; Design of Algorithms, OOP, DBMS, Computer Organization &amp; Architecture, Computer Networks, and 8086 Microprocessor.</p>
+            </article>
+
+            <article class="edu-entry">
+              <div class="edu-top">
+                <h3>Senior Secondary (Class XII, CBSE — PCM)</h3>
+                <span class="mono-meta">2023 – 2024 · 79.5%</span>
+              </div>
+              <p class="edu-org">Chameli Devi Public School, Indore</p>
+            </article>
+
+            <article class="edu-entry">
+              <div class="edu-top">
+                <h3>Secondary (Class X, CBSE)</h3>
+                <span class="mono-meta">2021 – 2022 · 74.5%</span>
+              </div>
+              <p class="edu-org">Chameli Devi Public School, Indore</p>
+            </article>
+          </div>
+
+          <div class="cert-box">
+            <div class="cert-top">
+              <div>
+                <span class="mono-meta">Verified Certification · Nov 2026</span>
+                <h3>SQL and Relational Databases 101 (DB0101EN)</h3>
+                <p>Issued by IBM Skills Network / Cognitive Class</p>
+              </div>
+              <a class="band-link" href="https://courses.cognitiveclass.ai/certificates/c7946b2f4d874e0989e5bea1fe15ce38" target="_blank" rel="noreferrer">
+                Verify
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="credentials-right">
+          <figure class="artifact-frame">
+            <img src="assets/ProfilePicture.jpg" alt="Abstract code and systems visualization representing Pratham Upasani's software engineering workspace" loading="lazy">
+            <figcaption>Pratham Upasani — B.Tech CSE (3rd Year), Indore, India. Open to Software Engineering, Full-Stack, and Flutter internships.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="contact-section" id="contact"><div class="container contact-inner"><div><h2>Have an idea?<br><span>Let’s make it real.</span></h2><p class="contact-copy">Open to new ideas, meaningful collaborations, and connections with people who share a passion for technology.</p></div><div class="contact-panel"><p class="contact-label">Contact Details</p><a class="email-link" href="mailto:prathamupasani75@gmail.com">prathamupasani75@gmail.com <span>↗</span></a><div class="social-links"><a href="https://www.linkedin.com/in/pratham-upasani-438bb7328/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/Pratham-Upasani" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.hackerrank.com/profile/prathamupasani75" target="_blank" rel="noreferrer">Hacker Rank ↗</a></div></div></div></section>
+    <section class="section contact-band" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-lead">
+          <h2>Open to software engineering internships &amp; technical builds.</h2>
+          <p>Based in Indore, Madhya Pradesh. Available for onsite Indore engineering teams and remote internship roles across TypeScript, Flutter, Java, Python, and SQL.</p>
+        </div>
+        <div class="contact-actions">
+          <div class="email-row">
+            <a class="email-direct" href="mailto:prathamupasani75@gmail.com">prathamupasani75@gmail.com</a>
+            <button class="btn-copy" type="button" id="copy-email-btn">Copy Email</button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          <div class="contact-links">
+            <a href="https://github.com/Pratham-Upasani" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/pratham-upasani-438bb7328/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.hackerrank.com/profile/prathamupasani75" target="_blank" rel="noreferrer">HackerRank</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><img src="assets/ProfilePicture.jpg" alt="Pratham Upasani" class="brand-photo"><span>Pratham Upasani<span class="brand-dot">.</span></span></a><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Pratham Upasani · Indore, MP</span>
+      <a class="back-top" href="#top">
+        Back to top
+        <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <path d="M7 11V3M7 3L3.5 6.5M7 3L10.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
   <script>
-    const toggle = document.querySelector('.menu-toggle');
-    const links = document.querySelector('.nav-links');
-    toggle.addEventListener('click', () => {
-      const open = links.classList.toggle('is-open');
-      toggle.setAttribute('aria-expanded', String(open));
-    });
-    links.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      links.classList.remove('is-open');
-      toggle.setAttribute('aria-expanded', 'false');
-    }));
-
-    const sectionLinks = [...links.querySelectorAll('a[href^="#"]')];
-    const sections = sectionLinks
-      .map(link => document.querySelector(link.getAttribute('href')))
-      .filter(Boolean);
-
-    function updateActiveLink() {
-      const activationPoint = window.innerHeight * 0.35;
-      let activeSection = sections[0];
-
-      sections.forEach(section => {
-        if (section.getBoundingClientRect().top <= activationPoint) {
-          activeSection = section;
-        }
-      });
-
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
-        activeSection = sections[sections.length - 1];
+    const SYSTEM_DATA = {
+      catalogmatch: {
+        index: "1 / 6",
+        title: "CatalogMatchAI",
+        domain: "Full-Stack & AI",
+        desc: "Wholesale storefront generator built on PostgreSQL, Express, React, and Node. Imports Excel/CSV catalogs, verifies buyer enquiries via email OTP, and powers an AI shopping assistant for budget-constrained bulk orders.",
+        stack: "TypeScript, React, Express, PostgreSQL, Workers AI, Playwright",
+        note: "Includes PostgreSQL migrations, R2 photo storage hooks, and Vitest/Playwright verification.",
+        link: "https://github.com/Pratham-Upasani/CatalogMatchAI",
+        linkText: "View Repository"
+      },
+      labelscan: {
+        index: "2 / 6",
+        title: "LabelScan",
+        domain: "Mobile & AI",
+        desc: "AI-driven compliance scanner built in Flutter to photograph product packaging, run OCR extraction and AI field analysis, and flag Legal Metrology rule violations.",
+        stack: "Flutter, Dart, OCR Pipeline, AI Analysis, Mobile UI",
+        note: "Separates Passed vs. Failed product history with rescan-to-verify reporting.",
+        link: "https://github.com/Pratham-Upasani/LabelScan",
+        linkText: "View Repository"
+      },
+      medcaller: {
+        index: "3 / 6",
+        title: "MedCaller",
+        domain: "Mobile & Cloud",
+        desc: "Healthcare caller-ID and patient history assistant in Flutter allowing doctors to review past clinical records immediately during incoming calls.",
+        stack: "Flutter, Firebase Auth, Cloud Firestore, Provider, Vosk ASR",
+        note: "Combines Android call logs, direct calling, and Vosk offline speech recognition.",
+        link: "https://github.com/Pratham-Upasani/Med-Caller",
+        linkText: "View Repository"
+      },
+      fileencryption: {
+        index: "4 / 6",
+        title: "File Encryption Tool",
+        domain: "Desktop Utility",
+        desc: "Java Swing desktop security utility providing reversible password-based repeating-key XOR encryption and decryption across buffered file streams.",
+        stack: "Java, Swing, AWT, Buffered File I/O, XOR Cipher",
+        note: "Built with deterministic stream recovery and dedicated Swing file-picker UI.",
+        link: "",
+        linkText: ""
+      },
+      filemerge: {
+        index: "5 / 6",
+        title: "File Merge Cost Optimizer",
+        domain: "Algorithms",
+        desc: "C++ Optimal Merge Pattern solver that minimizes cumulative merge cost across multi-file datasets by greedily combining the smallest pairs.",
+        stack: "C++, Greedy Algorithms, Min-Heap / Priority Queue",
+        note: "Achieves O(n log n) time and O(n) space complexity across external-sorting test cases.",
+        link: "",
+        linkText: ""
+      },
+      ytmp3: {
+        index: "6 / 6",
+        title: "YTmp3 & Python OOP Suite",
+        domain: "Mobile & Python",
+        desc: "Cross-platform Flutter media utility for extracting audio/video from YouTube URLs alongside modular Python OOP task management and XOR cipher suites.",
+        stack: "Flutter, Dart, Python, OOP, Data Structures",
+        note: "Demonstrates encapsulation, inheritance, priority sorting, and reversible cipher keys.",
+        link: "https://github.com/Pratham-Upasani/Python-DSA",
+        linkText: "View Python-DSA"
       }
+    };
 
-      sectionLinks.forEach(link => {
-        const isActive = link.getAttribute('href') === `#${activeSection.id}`;
-        link.classList.toggle('active', isActive);
-        if (isActive) {
-          link.setAttribute('aria-current', 'location');
-        } else {
-          link.removeAttribute('aria-current');
-        }
+    const tabs = [...document.querySelectorAll(".dossier-tab")];
+    const counterEl = document.getElementById("dossier-counter");
+    const titleEl = document.getElementById("detail-title");
+    const domainEl = document.getElementById("detail-domain");
+    const descEl = document.getElementById("detail-desc");
+    const stackEl = document.getElementById("detail-stack");
+    const noteEl = document.getElementById("detail-note");
+    const linkEl = document.getElementById("detail-link");
+
+    function selectSystem(key) {
+      const item = SYSTEM_DATA[key];
+      if (!item) return;
+
+      tabs.forEach((tab) => {
+        const active = tab.dataset.project === key;
+        tab.classList.toggle("is-active", active);
+        tab.setAttribute("aria-selected", String(active));
       });
+
+      counterEl.textContent = item.index;
+      titleEl.textContent = item.title;
+      domainEl.textContent = item.domain;
+      descEl.textContent = item.desc;
+      stackEl.textContent = item.stack;
+      noteEl.textContent = item.note;
+
+      if (item.link) {
+        linkEl.href = item.link;
+        linkEl.querySelector("span").textContent = item.linkText;
+        linkEl.hidden = false;
+      } else {
+        linkEl.hidden = true;
+      }
     }
 
-    window.addEventListener('scroll', updateActiveLink, { passive: true });
-    window.addEventListener('resize', updateActiveLink);
-    window.addEventListener('hashchange', updateActiveLink);
-    updateActiveLink();
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener("click", () => selectSystem(tab.dataset.project));
+      tab.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown" || e.key === "ArrowRight") {
+          e.preventDefault();
+          const next = tabs[(idx + 1) % tabs.length];
+          next.focus();
+          selectSystem(next.dataset.project);
+        } else if (e.key === "ArrowUp" || e.key === "ArrowLeft") {
+          e.preventDefault();
+          const prev = tabs[(idx - 1 + tabs.length) % tabs.length];
+          prev.focus();
+          selectSystem(prev.dataset.project);
+        }
+      });
+    });
+
+    const filterBtns = [...document.querySelectorAll(".filter-btn")];
+    const bands = [...document.querySelectorAll(".system-band")];
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        filterBtns.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", String(active));
+        });
+        bands.forEach((band) => {
+          const cats = (band.dataset.category || "").split(" ");
+          band.hidden = filter !== "all" && !cats.includes(filter);
+        });
+      });
+    });
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+    menuToggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("is-open");
+      menuToggle.classList.toggle("is-open", open);
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("is-open");
+        menuToggle.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const copyBtn = document.getElementById("copy-email-btn");
+    const copyStatus = document.getElementById("copy-status");
+    copyBtn.addEventListener("click", async () => {
+      const email = "prathamupasani75@gmail.com";
+      try {
+        await navigator.clipboard.writeText(email);
+        copyStatus.textContent = "Copied prathamupasani75@gmail.com to clipboard.";
+        copyBtn.textContent = "Copied";
+        setTimeout(() => {
+          copyBtn.textContent = "Copy Email";
+        }, 2200);
+      } catch {
+        copyStatus.textContent = "Clipboard unavailable — use prathamupasani75@gmail.com directly.";
+      }
+    });
   </script>
 </body>
 </html>
