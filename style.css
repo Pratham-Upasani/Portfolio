@@ -309,7 +309,7 @@ svg { flex-shrink: 0; }
   content: "";
 }
 .edu-org { margin-top: .45rem; color: var(--blue-dark); }
-.edu-detail, .cert-box p { margin-top: .35rem; color: var(--muted); }
+.cert-box p { margin-top: .35rem; color: var(--muted); }
 .cert-box { margin-top: 1.25rem; background: var(--paper); }
 .cert-box h3 { margin-top: .3rem; }
 
