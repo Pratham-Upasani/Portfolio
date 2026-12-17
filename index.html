@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Pratham Upasani — 3rd-year B.Tech CSE student in Indore building full-stack TypeScript/PERN web apps, Flutter AI mobile apps, Java tools, and C++ systems.">
+  <meta name="theme-color" content="#ffffff">
   <title>Pratham Upasani — Software &amp; AI Engineer</title>
   <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -14,8 +15,8 @@
 
   <header class="site-header">
     <nav class="nav container" aria-label="Primary navigation">
-      <a class="wordmark" href="#top">Pratham Upasani</a>
-      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <a class="wordmark" href="#top">Pratham <span>Upasani</span></a>
+      <button class="menu-toggle" hidden type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
         <svg class="icon-menu" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
           <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
         </svg>
@@ -24,9 +25,9 @@
         </svg>
       </button>
       <ul class="nav-links" id="primary-nav">
-        <li><a href="#systems">Systems</a></li>
-        <li><a href="#stack">Stack</a></li>
-        <li><a href="#credentials">Background</a></li>
+        <li><a href="#systems">Projects</a></li>
+        <li><a href="#stack">Skills</a></li>
+        <li><a href="#credentials">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -36,18 +37,19 @@
     <section class="hero" id="top">
       <div class="container hero-layout">
         <div class="hero-lead">
-          <h1>Software &amp; AI engineer building across web, mobile, and core systems.</h1>
+          <h1>Pratham Upasani</h1>
+          <p class="hero-role">Computer Science student · Software &amp; AI developer</p>
           <p class="hero-summary">
-            I am Pratham Upasani, a 3rd-year B.Tech Computer Science student at IIST Indore. I build production-oriented applications in TypeScript/PERN, Flutter with OCR and Firebase, Java desktop utilities, and algorithmic C++ tools.
+            I’m a third-year B.Tech Computer Science student at IIST Indore. I build TypeScript web apps, Flutter tools for OCR and AI, and desktop and command-line projects in Java and C++. I’m open to software engineering internships.
           </p>
           <div class="hero-actions">
             <a class="btn-primary" href="#systems">
-              <span>Inspect Shipped Systems</span>
+              <span>View My Work</span>
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
               </svg>
             </a>
-            <a class="btn-secondary" href="mailto:prathamupasani75@gmail.com">prathamupasani75@gmail.com</a>
+            <a class="btn-secondary" href="#contact">Get in Touch</a>
           </div>
           <div class="hero-links" aria-label="Developer profiles">
             <a href="https://github.com/Pratham-Upasani" target="_blank" rel="noreferrer">
@@ -71,40 +73,174 @@
           </div>
         </div>
 
-        <aside class="dossier-panel" aria-label="Interactive system index">
+        <div class="hero-art">
+          <img src="assets/ProfilePicture.jpg" width="288" height="288" alt="Blue and orange abstract code visualization" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="systems">
+      <div class="container">
+        <div class="section-bar">
+          <h2>Projects</h2>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-Stack &amp; AI</button>
+            <button class="filter-btn" type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
+            <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Systems &amp; DSA</button>
+          </div>
+        </div>
+
+        <div class="systems-ledger" id="systems-ledger">
+          <article class="system-band" data-category="fullstack">
+            <div class="band-id">
+              <h3>CatalogMatchAI</h3>
+              <p class="mono-meta">Full-Stack &amp; AI · TypeScript</p>
+            </div>
+            <div class="band-body">
+              <p>Turns supplier Excel/CSV sheets into a searchable wholesale storefront with an AI purchasing assistant that matches bulk quantities to budget constraints and routes verified buyer enquiries.</p>
+            </div>
+            <div class="band-specs">
+              <ul class="tech-tags"><li>React</li><li>Express</li><li>PostgreSQL</li><li>Node</li><li>Workers AI</li><li>Playwright</li></ul>
+            </div>
+            <a class="band-link" href="https://github.com/Pratham-Upasani/CatalogMatchAI" target="_blank" rel="noreferrer">
+              Repository
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="system-band" data-category="mobile fullstack">
+            <div class="band-id">
+              <h3>LabelScan</h3>
+              <p class="mono-meta">Mobile &amp; AI · Flutter</p>
+            </div>
+            <div class="band-body">
+              <p>AI-driven compliance mobile application built in Flutter to capture product packaging labels, run OCR extraction and AI field analysis, and verify declarations against Legal Metrology rules with Passed/Failed history and rescan reporting.</p>
+            </div>
+            <div class="band-specs">
+              <ul class="tech-tags"><li>Flutter</li><li>Dart</li><li>OCR Pipeline</li><li>AI Analysis</li><li>Mobile UI</li></ul>
+            </div>
+            <a class="band-link" href="https://github.com/Pratham-Upasani/LabelScan" target="_blank" rel="noreferrer">
+              Repository
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="system-band" data-category="mobile fullstack">
+            <div class="band-id">
+              <h3>MedCaller</h3>
+              <p class="mono-meta">Mobile &amp; Cloud · Flutter</p>
+            </div>
+            <div class="band-body">
+              <p>Healthcare caller-identification and patient record assistant built for doctors. Syncs clinical profiles in Cloud Firestore, integrates Android call logs and direct calling, and uses Vosk offline speech recognition for voice workflows.</p>
+            </div>
+            <div class="band-specs">
+              <ul class="tech-tags"><li>Flutter</li><li>Firebase Auth</li><li>Cloud Firestore</li><li>Provider</li><li>Vosk ASR</li></ul>
+            </div>
+            <a class="band-link" href="https://github.com/Pratham-Upasani/Med-Caller" target="_blank" rel="noreferrer">
+              Repository
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="system-band" data-category="systems">
+            <div class="band-id">
+              <h3>File Encryption Tool</h3>
+              <p class="mono-meta">Desktop Utility · Java</p>
+              <span class="band-status">Desktop Swing Build</span>
+            </div>
+            <div class="band-body">
+              <p>Java Swing and AWT desktop application implementing password-based repeating-key XOR encryption and decryption over buffered file streams, enabling clean payload recovery through a dedicated GUI.</p>
+            </div>
+            <div class="band-specs">
+              <ul class="tech-tags"><li>Java</li><li>Swing</li><li>AWT</li><li>Buffered File I/O</li><li>XOR Cipher</li></ul>
+            </div>
+          </article>
+
+          <article class="system-band" data-category="systems">
+            <div class="band-id">
+              <h3>File Merge Cost Optimizer</h3>
+              <p class="mono-meta">Algorithms · C++</p>
+              <span class="band-status">ADA Optimization</span>
+            </div>
+            <div class="band-body">
+              <p>Optimal Merge Pattern solver in C++ that greedily pairs minimum-size files via a Min-Heap strategy to minimize cumulative merge cost for external sorting and storage workloads in O(n log n) time.</p>
+            </div>
+            <div class="band-specs">
+              <ul class="tech-tags"><li>C++</li><li>Greedy Algorithms</li><li>Min-Heap</li><li>O(n log n)</li></ul>
+            </div>
+          </article>
+
+          <article class="system-band" data-category="mobile systems">
+            <div class="band-id">
+              <h3>YTmp3 &amp; Python OOP Suite</h3>
+              <p class="mono-meta">Utilities · Flutter &amp; Python</p>
+            </div>
+            <div class="band-body">
+              <p>Android Flutter tool for extracting audio and video streams from YouTube URLs, paired with modular Python OOP task management (encapsulation, inheritance, priority sorting) and reversible XOR Encryption modules.</p>
+            </div>
+            <div class="band-specs">
+              <ul class="tech-tags"><li>Flutter</li><li>Dart</li><li>Python</li><li>OOP</li><li>Data Structures</li></ul>
+            </div>
+            <div class="band-multi-links">
+              <a class="band-link" href="https://github.com/Pratham-Upasani/VibeCodingApps/tree/main/Youtube%20To%20Mp3%20Converter" target="_blank" rel="noreferrer">
+                YTmp3
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </a>
+              <a class="band-link" href="https://github.com/Pratham-Upasani/Python-DSA" target="_blank" rel="noreferrer">
+                Python-DSA
+                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <details class="project-index">
+          <summary>Explore project architecture</summary>
+        <aside class="dossier-panel" aria-label="Interactive project architecture index">
           <div class="dossier-head">
-            <span class="mono-label">Shipped System Index</span>
+            <span class="mono-label">Project index</span>
             <span class="mono-label dossier-counter" id="dossier-counter">1 / 6</span>
           </div>
 
           <div class="dossier-list" role="tablist" aria-label="Select a project to inspect">
-            <button class="dossier-tab is-active" type="button" role="tab" aria-selected="true" data-project="catalogmatch">
+            <button class="dossier-tab is-active" type="button" role="tab" aria-controls="dossier-detail" aria-selected="true" id="tab-catalogmatch" tabindex="0" data-project="catalogmatch">
               <span class="tab-name">CatalogMatchAI</span>
               <span class="tab-tech">TypeScript · PERN · AI</span>
             </button>
-            <button class="dossier-tab" type="button" role="tab" aria-selected="false" data-project="labelscan">
+            <button class="dossier-tab" type="button" role="tab" aria-controls="dossier-detail" aria-selected="false" id="tab-labelscan" tabindex="-1" data-project="labelscan">
               <span class="tab-name">LabelScan</span>
               <span class="tab-tech">Flutter · OCR · AI</span>
             </button>
-            <button class="dossier-tab" type="button" role="tab" aria-selected="false" data-project="medcaller">
+            <button class="dossier-tab" type="button" role="tab" aria-controls="dossier-detail" aria-selected="false" id="tab-medcaller" tabindex="-1" data-project="medcaller">
               <span class="tab-name">MedCaller</span>
               <span class="tab-tech">Flutter · Firebase · Vosk</span>
             </button>
-            <button class="dossier-tab" type="button" role="tab" aria-selected="false" data-project="fileencryption">
+            <button class="dossier-tab" type="button" role="tab" aria-controls="dossier-detail" aria-selected="false" id="tab-fileencryption" tabindex="-1" data-project="fileencryption">
               <span class="tab-name">File Encryption Tool</span>
               <span class="tab-tech">Java · Swing · XOR</span>
             </button>
-            <button class="dossier-tab" type="button" role="tab" aria-selected="false" data-project="filemerge">
+            <button class="dossier-tab" type="button" role="tab" aria-controls="dossier-detail" aria-selected="false" id="tab-filemerge" tabindex="-1" data-project="filemerge">
               <span class="tab-name">File Merge Optimizer</span>
               <span class="tab-tech">C++ · Greedy · Min-Heap</span>
             </button>
-            <button class="dossier-tab" type="button" role="tab" aria-selected="false" data-project="ytmp3">
+            <button class="dossier-tab" type="button" role="tab" aria-controls="dossier-detail" aria-selected="false" id="tab-ytmp3" tabindex="-1" data-project="ytmp3">
               <span class="tab-name">YTmp3 &amp; Python OOP</span>
               <span class="tab-tech">Flutter · Python</span>
             </button>
           </div>
 
-          <div class="dossier-detail" id="dossier-detail" aria-live="polite">
+          <div class="dossier-detail" id="dossier-detail" role="tabpanel" aria-labelledby="tab-catalogmatch" tabindex="0">
             <div class="dossier-detail-top">
               <h2 id="detail-title">CatalogMatchAI</h2>
               <span class="mono-tag" id="detail-domain">Full-Stack &amp; AI</span>
@@ -133,140 +269,7 @@
             </div>
           </div>
         </aside>
-      </div>
-    </section>
-
-    <section class="section" id="systems">
-      <div class="container">
-        <div class="section-bar">
-          <h2>Shipped Systems</h2>
-          <div class="filter-bar" role="group" aria-label="Filter systems by category">
-            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
-            <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-Stack &amp; AI</button>
-            <button class="filter-btn" type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
-            <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Systems &amp; DSA</button>
-          </div>
-        </div>
-
-        <div class="systems-ledger" id="systems-ledger">
-          <article class="system-band" data-category="fullstack">
-            <div class="band-id">
-              <h3>CatalogMatchAI</h3>
-              <p class="mono-meta">Full-Stack &amp; AI · TypeScript</p>
-              <a class="band-link" href="https://github.com/Pratham-Upasani/CatalogMatchAI" target="_blank" rel="noreferrer">
-                Repository
-                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                  <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
-                </svg>
-              </a>
-            </div>
-            <div class="band-body">
-              <p>Turns supplier Excel/CSV sheets into a searchable wholesale storefront with an AI purchasing assistant that matches bulk quantities to budget constraints and routes verified buyer enquiries.</p>
-            </div>
-            <div class="band-specs">
-              <span class="spec-label">Stack</span>
-              <p class="mono-spec">React · Express · PostgreSQL · Node · Workers AI · Playwright</p>
-            </div>
-          </article>
-
-          <article class="system-band" data-category="mobile fullstack">
-            <div class="band-id">
-              <h3>LabelScan</h3>
-              <p class="mono-meta">Mobile &amp; AI · Flutter</p>
-              <a class="band-link" href="https://github.com/Pratham-Upasani/LabelScan" target="_blank" rel="noreferrer">
-                Repository
-                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                  <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
-                </svg>
-              </a>
-            </div>
-            <div class="band-body">
-              <p>AI-driven compliance mobile application built in Flutter to capture product packaging labels, run OCR extraction and AI field analysis, and verify declarations against Legal Metrology rules with Passed/Failed history and rescan reporting.</p>
-            </div>
-            <div class="band-specs">
-              <span class="spec-label">Stack</span>
-              <p class="mono-spec">Flutter · Dart · OCR Pipeline · AI Analysis · Mobile UI</p>
-            </div>
-          </article>
-
-          <article class="system-band" data-category="mobile fullstack">
-            <div class="band-id">
-              <h3>MedCaller</h3>
-              <p class="mono-meta">Mobile &amp; Cloud · Flutter</p>
-              <a class="band-link" href="https://github.com/Pratham-Upasani/Med-Caller" target="_blank" rel="noreferrer">
-                Repository
-                <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                  <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
-                </svg>
-              </a>
-            </div>
-            <div class="band-body">
-              <p>Healthcare caller-identification and patient record assistant built for doctors. Syncs clinical profiles in Cloud Firestore, integrates Android call logs and direct calling, and uses Vosk offline speech recognition for voice workflows.</p>
-            </div>
-            <div class="band-specs">
-              <span class="spec-label">Stack</span>
-              <p class="mono-spec">Flutter · Firebase Auth · Cloud Firestore · Provider · Vosk ASR</p>
-            </div>
-          </article>
-
-          <article class="system-band" data-category="systems">
-            <div class="band-id">
-              <h3>File Encryption Tool</h3>
-              <p class="mono-meta">Desktop Utility · Java</p>
-              <span class="band-status">Desktop Swing Build</span>
-            </div>
-            <div class="band-body">
-              <p>Java Swing and AWT desktop application implementing password-based repeating-key XOR encryption and decryption over buffered file streams, enabling clean payload recovery through a dedicated GUI.</p>
-            </div>
-            <div class="band-specs">
-              <span class="spec-label">Stack</span>
-              <p class="mono-spec">Java · Swing · AWT · Buffered File I/O · XOR Cipher</p>
-            </div>
-          </article>
-
-          <article class="system-band" data-category="systems">
-            <div class="band-id">
-              <h3>File Merge Cost Optimizer</h3>
-              <p class="mono-meta">Algorithms · C++</p>
-              <span class="band-status">ADA Optimization</span>
-            </div>
-            <div class="band-body">
-              <p>Optimal Merge Pattern solver in C++ that greedily pairs minimum-size files via a Min-Heap strategy to minimize cumulative merge cost for external sorting and storage workloads in O(n log n) time.</p>
-            </div>
-            <div class="band-specs">
-              <span class="spec-label">Stack</span>
-              <p class="mono-spec">C++ · Greedy Algorithms · Min-Heap · O(n log n)</p>
-            </div>
-          </article>
-
-          <article class="system-band" data-category="mobile systems">
-            <div class="band-id">
-              <h3>YTmp3 &amp; Python OOP Suite</h3>
-              <p class="mono-meta">Utilities · Flutter &amp; Python</p>
-              <div class="band-multi-links">
-                <a class="band-link" href="https://github.com/Pratham-Upasani/VibeCodingApps/tree/main/Youtube%20To%20Mp3%20Converter" target="_blank" rel="noreferrer">
-                  YTmp3
-                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                    <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
-                  </svg>
-                </a>
-                <a class="band-link" href="https://github.com/Pratham-Upasani/Python-DSA" target="_blank" rel="noreferrer">
-                  Python-DSA
-                  <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                    <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
-                  </svg>
-                </a>
-              </div>
-            </div>
-            <div class="band-body">
-              <p>Android Flutter tool for extracting audio and video streams from YouTube URLs, paired with modular Python OOP task management (encapsulation, inheritance, priority sorting) and reversible XOR Encryption modules.</p>
-            </div>
-            <div class="band-specs">
-              <span class="spec-label">Stack</span>
-              <p class="mono-spec">Flutter · Dart · Python · OOP · Data Structures</p>
-            </div>
-          </article>
-        </div>
+        </details>
       </div>
     </section>
 
@@ -277,20 +280,20 @@
         </div>
         <div class="spec-matrix">
           <div class="spec-row">
-            <div class="spec-key">Languages</div>
-            <div class="spec-val">TypeScript, Python, Java, C, C++, Dart, SQL, HTML5, CSS3, JavaScript, 8086 Assembly</div>
+            <h3 class="spec-key">Languages</h3>
+            <ul class="tech-tags"><li>TypeScript</li><li>Python</li><li>Java</li><li>C</li><li>C++</li><li>Dart</li><li>SQL</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>8086 Assembly</li></ul>
           </div>
           <div class="spec-row">
-            <div class="spec-key">Web &amp; Mobile Frameworks</div>
-            <div class="spec-val">React, Express, Node.js, Flutter, Firebase Auth, Cloud Firestore, Java Swing &amp; AWT, JDBC, JSP, NumPy, Pandas</div>
+            <h3 class="spec-key">Web &amp; Mobile Frameworks</h3>
+            <ul class="tech-tags"><li>React</li><li>Express</li><li>Node.js</li><li>Flutter</li><li>Firebase Auth</li><li>Cloud Firestore</li><li>Java Swing &amp; AWT</li><li>JDBC</li><li>JSP</li><li>NumPy</li><li>Pandas</li></ul>
           </div>
           <div class="spec-row">
-            <div class="spec-key">Core CS Foundations</div>
-            <div class="spec-val">Data Structures &amp; Algorithms, Greedy Optimization (Min-Heap), Object-Oriented Programming, Relational Databases (DDL/DML), Computer Networks (STP, Inter-VLAN), OCR &amp; AI Pipelines</div>
+            <h3 class="spec-key">Core CS Foundations</h3>
+            <ul class="tech-tags"><li>Data Structures &amp; Algorithms</li><li>Greedy Optimization (Min-Heap)</li><li>Object-Oriented Programming</li><li>Relational Databases (DDL/DML)</li><li>Computer Networks (STP, Inter-VLAN)</li><li>OCR &amp; AI Pipelines</li></ul>
           </div>
           <div class="spec-row">
-            <div class="spec-key">Tooling &amp; Verification</div>
-            <div class="spec-val">PostgreSQL, MySQL, Git, GitHub, Cloudflare Workers &amp; R2, Playwright, Vitest, Cisco Packet Tracer, Android Studio, LaTeX</div>
+            <h3 class="spec-key">Tooling &amp; Verification</h3>
+            <ul class="tech-tags"><li>PostgreSQL</li><li>MySQL</li><li>Git</li><li>GitHub</li><li>Cloudflare Workers &amp; R2</li><li>Playwright</li><li>Vitest</li><li>Cisco Packet Tracer</li><li>Android Studio</li><li>LaTeX</li></ul>
           </div>
         </div>
       </div>
@@ -299,7 +302,9 @@
     <section class="section" id="credentials">
       <div class="container credentials-grid">
         <div class="credentials-left">
-          <h2>Education &amp; Credentials</h2>
+          <div class="section-bar">
+            <h2>Education &amp; Credentials</h2>
+          </div>
 
           <div class="edu-list">
             <article class="edu-entry">
@@ -345,20 +350,14 @@
           </div>
         </div>
 
-        <div class="credentials-right">
-          <figure class="artifact-frame">
-            <img src="assets/ProfilePicture.jpg" alt="Abstract code and systems visualization representing Pratham Upasani's software engineering workspace" loading="lazy">
-            <figcaption>Pratham Upasani — B.Tech CSE (3rd Year), Indore, India. Open to Software Engineering, Full-Stack, and Flutter internships.</figcaption>
-          </figure>
-        </div>
       </div>
     </section>
 
     <section class="section contact-band" id="contact">
       <div class="container contact-grid">
         <div class="contact-lead">
-          <h2>Open to software engineering internships &amp; technical builds.</h2>
-          <p>Based in Indore, Madhya Pradesh. Available for onsite Indore engineering teams and remote internship roles across TypeScript, Flutter, Java, Python, and SQL.</p>
+          <h2>Get in Touch</h2>
+          <p>I’m open to software engineering internships in Indore and remote roles.</p>
         </div>
         <div class="contact-actions">
           <div class="email-row">
@@ -469,6 +468,8 @@
         const active = tab.dataset.project === key;
         tab.classList.toggle("is-active", active);
         tab.setAttribute("aria-selected", String(active));
+        tab.tabIndex = active ? 0 : -1;
+        if (active) document.getElementById("dossier-detail").setAttribute("aria-labelledby", tab.id);
       });
 
       counterEl.textContent = item.index;
@@ -524,17 +525,22 @@
 
     const menuToggle = document.querySelector(".menu-toggle");
     const navLinks = document.querySelector(".nav-links");
-    menuToggle.addEventListener("click", () => {
-      const open = navLinks.classList.toggle("is-open");
+    function setMenuOpen(open) {
+      navLinks.classList.toggle("is-open", open);
       menuToggle.classList.toggle("is-open", open);
       menuToggle.setAttribute("aria-expanded", String(open));
-    });
+    }
+
+    menuToggle.hidden = false;
+    menuToggle.addEventListener("click", () => setMenuOpen(!navLinks.classList.contains("is-open")));
     navLinks.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        navLinks.classList.remove("is-open");
-        menuToggle.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-      });
+      link.addEventListener("click", () => setMenuOpen(false));
+    });
+    document.querySelector(".nav").addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && navLinks.classList.contains("is-open")) {
+        setMenuOpen(false);
+        menuToggle.focus();
+      }
     });
 
     const copyBtn = document.getElementById("copy-email-btn");
